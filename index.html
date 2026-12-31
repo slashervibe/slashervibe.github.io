@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math Club</title>
+<style>
+  /* CHANGE COLORS HERE */
+  body {
+    background: #eef4ff;
+    color: #14213d;
+    font-family: Verdana, sans-serif;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: auto;
+    padding: 24px;
+  }
+  h1 { font-size: 2.4rem; margin-bottom: 0; }
+  section { border-top: 3px solid #14213d; margin-top: 24px; }
+  button, input { font: inherit; padding: 8px 14px; }
+</style>
+</head>
+<body>
+
+  <!-- CHANGE YOUR WORDS HERE -->
+  <h1>Math Club</h1>
+  <p>We solve puzzles, play games and learn cool tricks.</p>
+
+  <section>
+    <h2>When we meet</h2>
+    <p>Tuesdays after school in Room 12.</p>
+  </section>
+
+  <section>
+    <h2>Puzzle of the week</h2>
+    <p>What is 1 + 2 + 3 + ... + 100?</p>
+    <input id="guess" type="number" aria-label="Your answer">
+    <button onclick="check()">Check my answer</button>
+    <p id="result" role="status"></p>
+  </section>
+
+<script>
+  function check() {
+    var guess = document.getElementById("guess").value;
+    var result = document.getElementById("result");
+    if (guess === "5050") {        // CHANGE THE ANSWER HERE
+      result.textContent = "Correct! Great job.";
+    } else {
+      result.textContent = "Not yet. Try pairing 1 with 100.";
+    }
+  }
+</script>
+</body>
+</html>
